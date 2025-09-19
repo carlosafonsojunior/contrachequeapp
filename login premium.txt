@@ -1,0 +1,1 @@
+admin@contracheck.com.br: admin123 rh@contracheck.com.br: rh123 gerente@contracheck.com.br: gerente123
